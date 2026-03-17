@@ -10,6 +10,7 @@ AOS.init({
     duration: 500,
     once: true,
     offset: 100,
+    disable: 'mobile'
 });
 navLinks.forEach(link => {
     link.addEventListener('click', () =>{
